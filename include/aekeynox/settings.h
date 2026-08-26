@@ -181,7 +181,7 @@
 // your keyboard layout. Keys that are originally on the ZBN/ QWERTY-positions
 // will be duplicated on a 1dk layer. This reduces the number of keys required to
 // write texts, and thus limits finger movement (at the cost of a couple of extra
-// keystrokes). The adaptations are layout-specific; as of today, only Ergol is
+// keystrokes). The adaptations are layout-specific; as of today, only Ergo-L is
 // supported.
 
 // #define ENABLE_HUMMINGBIRD_MODE
